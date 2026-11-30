@@ -4,7 +4,7 @@ using System.Windows.Forms;
 namespace CreditBank {
     public class MainForm : Form {
         public MainForm() {
-            Text = "Кредитный отдел — операции";
+            Text = "Кредитный отдел — операции и погашение";
             ClientSize = new Size(450, 210);
             StartPosition = FormStartPosition.CenterScreen;
             var label = new Label { Text = "Учёт кредитов юридических лиц", AutoSize = true, Location = new Point(24, 24), Font = new Font("Segoe UI", 13) };
